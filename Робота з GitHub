@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Візитка проєкту: Штучний інтелект в екології</title>
+    <meta name="description" content="Візитка річного проєкту учня 11 класу на тему використання штучного інтелекту для вирішення екологічних проблем.">
+    <style>
+        :root {
+            --bg-color: #ffffff;
+            --primary-color: #1b4332;
+        }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--primary-color);
+            line-height: 1.6;
+            padding: 2rem 1rem;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        header {
+            text-align: center;
+            margin-bottom: 3rem;
+            border-bottom: 2px solid var(--primary-color);
+            padding-bottom: 1.5rem;
+        }
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .description {
+            font-size: 1.15rem;
+            max-width: 650px;
+            margin: 0 auto;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+        .card {
+            border: 2px solid var(--primary-color);
+            padding: 1.5rem;
+            border-radius: 4px;
+            transition: background-color 0.2s ease;
+        }
+        .card:hover {
+            background-color: var(--primary-color);
+            color: var(--bg-color);
+        }
+        .card h2 {
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+        .card p {
+            font-size: 1rem;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Штучний інтелект в екології</h1>
+            <p class="description">
+                Цей проєкт присвячений дослідженню можливостей застосування сучасних алгоритмів штучного інтелекту для аналізу стану довкілля. Ми вивчаємо, як за допомогою комп'ютерного зору та аналізу даних можна ефективно виявляти незаконні вирубки лісів і сортувати сміття. Розроблені рішення допоможуть автоматизувати моніторинг екологічних проблем та зберегти природні ресурси для майбутніх поколінь.
+            </p>
+        </header>
+
+        <main class="grid">
+            <div class="card">
+                <h2>Гра</h2>
+                <p>Інтерактивний симулятор екологічно свідомого міста, де ШІ допомагає розподіляти ресурси та зменшувати викиди.</p>
+            </div>
+            <div class="card">
+                <h2>Бот</h2>
+                <p>Віртуальний асистент, який автоматично класифікує побутові відходи за фотографією користувача.</p>
+            </div>
+            <div class="card">
+                <h2>Сайт</h2>
+                <p>Інформаційна платформа з інтерактивною картою моніторингу чистоти повітря у реальному часі.</p>
+            </div>
+            <div class="card">
+                <h2>Застосунок</h2>
+                <p>Мобільний додаток для сканування лісових зон та оперативного сповіщення про виявлені аномалії.</p>
+            </div>
+        </main>
+    </div>
+
+</body>
+</html>
